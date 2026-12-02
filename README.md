@@ -17,7 +17,7 @@ python3 -m http.server 5173
 Open http://localhost:5173
 
 ## Images
-- **Your photo:** save a square headshot (800×800 or larger) as `assets/profile.jpg`.
+- [x] **Your photo:** save a square headshot (800×800 or larger) as `assets/profile.jpg`.
   It replaces the "AY" initials automatically, with no code change needed.
 - **App screenshots:** each project shows a phone mockup built in CSS. To use real
   screenshots, put an image in `assets/` (e.g. `gtu-hero.png`) and replace that
@@ -31,8 +31,8 @@ Open http://localhost:5173
 ## Still to fill in (search `TODO` in index.html)
 - [x] GitHub profile URL
 - [x] Google Play links for GTU Hero and QuantaFi
-- [ ] App Store links for GTU Hero and QuantaFi
-- [ ] CureWise public link
+- [x] App Store links for CureWise and QuantaFi (GTU Hero iOS: "coming soon")
+- [x] CureWise public link
 - [ ] 2–3 bullets per job in Experience
 - [ ] After deploying: `og:url` + `og:image` (1200×630) for link previews
 
